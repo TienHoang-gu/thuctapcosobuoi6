@@ -1,0 +1,5 @@
+C:/Users/MSI/Downloads/SDK_1.0.3_NUCLEO-F401RE/shared-20260323T021029Z-3-001/Drivers/STM32F401RE_StdPeriph_Driver/src/nvic.c:63:6:NVIC_PriorityGroupConfig	16	static
+C:/Users/MSI/Downloads/SDK_1.0.3_NUCLEO-F401RE/shared-20260323T021029Z-3-001/Drivers/STM32F401RE_StdPeriph_Driver/src/nvic.c:81:6:NVIC_Init	24	static
+C:/Users/MSI/Downloads/SDK_1.0.3_NUCLEO-F401RE/shared-20260323T021029Z-3-001/Drivers/STM32F401RE_StdPeriph_Driver/src/nvic.c:125:6:NVIC_SetVectorTable	16	static
+C:/Users/MSI/Downloads/SDK_1.0.3_NUCLEO-F401RE/shared-20260323T021029Z-3-001/Drivers/STM32F401RE_StdPeriph_Driver/src/nvic.c:144:6:NVIC_SystemLPConfig	16	static
+C:/Users/MSI/Downloads/SDK_1.0.3_NUCLEO-F401RE/shared-20260323T021029Z-3-001/Drivers/STM32F401RE_StdPeriph_Driver/src/nvic.c:168:6:SysTick_CLKSourceConfig	16	static
